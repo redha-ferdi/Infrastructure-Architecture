@@ -1,0 +1,57 @@
+# Infrastructure Architecture | Redha Ferdi
+
+Architecture des systèmes d'information critiques • BUILD & RUN • Résilience • Sécurité opérationnelle
+
+Portfolio technique destiné à illustrer ma pratique de l'architecture et du pilotage des infrastructures, avec plus de 20 ans d'expérience IT dans des environnements critiques et réglementés, dont cinq ans comme CTO à l'international.
+
+## À découvrir
+
+| Dossier | Contenu |
+|---|---|
+| [Architectures](architectures/) | Virtualisation VMware, segmentation réseau, hébergement multisite, architecture applicative santé |
+| [Opérations](operations/) | PRA/PCA, migration, supervision, sauvegarde et exploitation |
+| [Gouvernance](governance/) | Matrice de flux générique, décisions d'architecture et risques |
+| [Dimensionnement](tools/) | Calcul de capacité N+1, stockage et marge de croissance |
+| [Exemples](examples/) | Jeu de données fictif et résultat reproductible |
+
+## Vue d'ensemble
+
+```mermaid
+flowchart LR
+  U[Utilisateurs et sites distants] --> FW[Pare-feu / VPN]
+  FW --> DMZ[DMZ / passerelle applicative]
+  DMZ --> APP[Zone applicative]
+  APP --> DB[Zone données]
+  OPS[Administration sécurisée] --> APP
+  OPS --> DB
+  APP --> OBS[Supervision]
+  DB --> OBS
+  DB --> BK[Sauvegarde isolée]
+  BK --> DR[Site de reprise]
+```
+
+## Expérience et périmètre
+
+- Architecture et exploitation d'environnements VMware vSphere : clusters, HA, DRS, vMotion, stockage SAN et migrations.
+- Systèmes Windows/Linux, Active Directory, Citrix, bases Oracle et SQL Server, interconnexions VPN et segmentation.
+- Continuité de service, sauvegarde, supervision et support N3 ; coordination des équipes techniques et des hébergeurs.
+- Intégration de systèmes métiers de santé et pilotage de projets de modernisation.
+
+Les documents de ce dépôt sont des **architectures de référence reconstruites à titre pédagogique**, et non des plans de production, des documents d'employeurs ou des preuves de déploiement. Les chiffres, objectifs RTO/RPO et noms de zones sont fictifs. Aucun identifiant, adresse IP réelle, donnée patient ou détail confidentiel n'est publié. Aucun résultat de performance réel n'est revendiqué.
+
+## Exécuter le calcul de capacité
+
+Python 3.10+ ; bibliothèque standard uniquement.
+
+```bash
+python tools/capacity.py examples/cluster.json
+python -m unittest discover -s tests -v
+```
+
+Le calcul est une aide au cadrage, pas un outil de validation constructeur. Voir [hypothèses et limites](tools/README.md).
+
+## Author
+
+Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity
+
+Les documents sont rédigés en français ; les scripts utilisent des noms de variables anglais.

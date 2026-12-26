@@ -1,0 +1,7 @@
+id,source_zone,destination_zone,service,direction,justification,owner,status,validation
+F01,users,dmz,HTTPS,initiated,Accès applicatif,Application,PROPOSED,Test positif et refus hors périmètre
+F02,dmz,application,API_TLS,initiated,Relais applicatif,Application,PROPOSED,Authentification et contrôle accès
+F03,application,data,DB_TLS,initiated,Accès données,DBA,PROPOSED,Compte de service limité
+F04,management,application,ADMIN_SECURE,initiated,Administration,Infrastructure,PROPOSED,Accès nominatif et journalisation
+F05,application,monitoring,LOG_TLS,initiated,Collecte événements,Exploitation,PROPOSED,Absence de données sensibles
+F06,data,backup,BACKUP_CONTROLLED,initiated,Sauvegarde,Backup,PROPOSED,Test restauration et isolement

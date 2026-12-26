@@ -1,0 +1,27 @@
+{
+  "surviving_hosts": 3,
+  "metrics": {
+    "cpu_core_equivalents": {
+      "available": 96.0,
+      "planning_limit": 76.8,
+      "projected_demand": 62.4,
+      "margin": 14.4,
+      "within_limit": true
+    },
+    "ram_gib": {
+      "available": 768.0,
+      "planning_limit": 652.8,
+      "projected_demand": 540.0,
+      "margin": 112.8,
+      "within_limit": true
+    },
+    "storage_gib": {
+      "available": 20000.0,
+      "planning_limit": 16000.0,
+      "projected_demand": 13200.0,
+      "margin": 2800.0,
+      "within_limit": true
+    }
+  },
+  "within_limits": true
+}

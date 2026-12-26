@@ -1,0 +1,13 @@
+{
+  "hosts": 4,
+  "cores_per_host": 32,
+  "ram_gib_per_host": 256,
+  "usable_storage_gib": 20000,
+  "cpu_demand": 52,
+  "ram_demand_gib": 450,
+  "storage_demand_gib": 11000,
+  "growth_ratio": 0.20,
+  "cpu_limit_ratio": 0.80,
+  "ram_limit_ratio": 0.85,
+  "storage_limit_ratio": 0.80
+}
