@@ -1,5 +1,11 @@
 # Capacity planner
 
+<!-- pinkred:identity:start -->
+**pinkred Infrastructure Architecture Lab — Redha Ferdi**
+
+*Architecture IT · BUILD & RUN, haute disponibilité et résilience — Outillage technique et validation d’architecture*
+<!-- pinkred:identity:end -->
+
 Le script calcule la capacité restant après la perte d'un hôte pour un cluster homogène, et compare la demande projetée (croissance incluse) à un seuil d'utilisation CPU/RAM configurable. Le stockage est estimé sur la capacité utile déclarée (après RAID/réplication) et une réserve configurable.
 
 - CPU : demande en équivalents cœurs physiques (pas somme des vCPU).

@@ -1,5 +1,11 @@
 # Infrastructure Architecture | Redha Ferdi
 
+<!-- pinkred:identity:start -->
+**pinkred Infrastructure Architecture Lab — Redha Ferdi**
+
+*Architecture IT · BUILD & RUN, haute disponibilité et résilience*
+<!-- pinkred:identity:end -->
+
 Architecture des systèmes d'information critiques • BUILD & RUN • Résilience • Sécurité opérationnelle
 
 Portfolio technique destiné à illustrer ma pratique de l'architecture et du pilotage des infrastructures, avec plus de 20 ans d'expérience IT dans des environnements critiques et réglementés, dont cinq ans comme CTO à l'international.
@@ -60,6 +66,8 @@ Les documents sont rédigés en français ; les scripts utilisent des noms de va
 Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
 
 La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
 <!-- pinkred:signature:end -->
