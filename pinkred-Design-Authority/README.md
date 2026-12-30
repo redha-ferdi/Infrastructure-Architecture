@@ -1,5 +1,9 @@
 # pinkred Design Authority
 
+## Tableau de bord interactif
+
+[Accéder à pinkred Design Authority](index.html)
+
 **pinkred Design Authority — Redha Ferdi**  
 *IT Architecture · Infrastructure & Operations · Strategic Transformation · Cybersecurity*
 
