@@ -1,0 +1,9 @@
+id,source,destination,protocol,port,purpose,control,status
+F01,Utilisateurs,Passerelle applicative,TCP,443,HTTPS,Authentification + filtrage,Proposé
+F02,Passerelle,App ERP,TCP,443,API interne,TLS + allowlist,Proposé
+F03,App ERP,DB ERP,TCP,1433,SQL Server (hypothèse),TLS + identité service,À confirmer
+F04,Postes domaine,DNS AD,UDP/TCP,53,Résolution,DNS interne,Proposé
+F05,Postes domaine,AD DS,UDP/TCP,88,Kerberos,Segmentation et journalisation,À compléter
+F06,Bastion,Hôtes VMware,TCP,443,Administration,MFA + RBAC + logs,Proposé
+F07,Collecteurs,SIEM,TCP,6514,Syslog TLS,Certificats + ACL,À confirmer
+F08,Connecteur identité,Entra ID,TCP,443,Synchronisation HTTPS,Sortie contrôlée,À confirmer

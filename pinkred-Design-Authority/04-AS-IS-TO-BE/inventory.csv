@@ -1,0 +1,6 @@
+asset_group,count,state,target,dependency
+Legacy IBM (type à découvrir),1,Type/OS/support inconnus,Maintien jusqu'à qualification,"ERP, interfaces"
+VM locales éligibles au maintien,48,Hyperviseur hypothétique,Cluster local,"Stockage, AD, DNS"
+VM candidates cloud,12,Eligibilité à confirmer,Azure après pilote,"IAM, réseau, données"
+Sites,3,WAN hétérogène supposé,Connectivité sécurisée,"DNS, opérateurs"
+Utilisateurs,240,Identité hybride à qualifier,AD + Entra ID,"RH, applications"

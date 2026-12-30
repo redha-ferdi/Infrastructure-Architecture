@@ -1,0 +1,9 @@
+activity,DSI,Design Authority,RSSI,MSP,Metier
+Schéma directeur,A,R,C,C,C
+DAT et ADR,A,R,C,C,C
+Avis sécurité,I,C,A/R,C,I
+Exploitation standard,I,A,C,R,I
+Recette métier,I,C,C,R,A
+Go/no-go production,A,R,C,C,C
+Incident majeur,I,A,C,R,C
+Restitution documentaire,I,A,C,R,I

@@ -1,0 +1,282 @@
+{
+  "name": "Entreprise Démo M3",
+  "description": "Entreprise multisite fictive",
+  "sites": 3,
+  "users": 240,
+  "workloads": 60,
+  "capacity": {
+    "hosts": 3,
+    "cores_per_host": 32,
+    "ram_per_host_gib": 256,
+    "ram_reserve_per_host_gib": 26,
+    "vcpu_demand": 96,
+    "ram_demand_gib": 300,
+    "storage_used_tib": 12,
+    "storage_usable_tib": 24,
+    "growth_pct": 25,
+    "cpu_ratio_limit": 2,
+    "storage_limit_pct": 80
+  },
+  "options": [
+    {
+      "id": "A",
+      "name": "Renouvellement on-premise",
+      "capex": 180,
+      "annual_opex": 110,
+      "scores": [
+        4,
+        5,
+        3,
+        3,
+        3
+      ],
+      "assumptions": "60 workloads locaux ; renouvellement complet et support."
+    },
+    {
+      "id": "B",
+      "name": "Hybride sélectif",
+      "capex": 150,
+      "annual_opex": 100,
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        4
+      ],
+      "assumptions": "48 workloads locaux, 12 cloud après qualification ; connectivité et exploitation incluses."
+    },
+    {
+      "id": "C",
+      "name": "Cloud majoritaire",
+      "capex": 90,
+      "annual_opex": 145,
+      "scores": [
+        3,
+        3,
+        5,
+        3,
+        3
+      ],
+      "assumptions": "Migration majoritaire sous réserve de compatibilité ; consommation et transferts variables."
+    }
+  ],
+  "weights": [
+    {
+      "label": "Compatibilité / continuité",
+      "weight": 30
+    },
+    {
+      "label": "Maîtrise des risques",
+      "weight": 25
+    },
+    {
+      "label": "Évolutivité",
+      "weight": 15
+    },
+    {
+      "label": "TCO",
+      "weight": 20
+    },
+    {
+      "label": "Exploitabilité",
+      "weight": 10
+    }
+  ],
+  "roadmap": [
+    {
+      "id": "W1",
+      "period": "J1–30",
+      "title": "Diagnostic",
+      "owner": "Design Authority",
+      "deliverable": "Cartographie, BIA, inventaire IBM et risques",
+      "depends": [],
+      "gate": "Inventaire et criticité approuvés"
+    },
+    {
+      "id": "W2",
+      "period": "J31–60",
+      "title": "Conception & arbitrage",
+      "owner": "Design Authority + RSSI",
+      "deliverable": "DAT, ADR, budget, matrice de flux",
+      "depends": [
+        "W1"
+      ],
+      "gate": "Cible et financement approuvés"
+    },
+    {
+      "id": "W3",
+      "period": "J61–90",
+      "title": "Pilotes",
+      "owner": "Architecte + MSP",
+      "deliverable": "Pilotes IAM, réseau, sauvegarde",
+      "depends": [
+        "W2"
+      ],
+      "gate": "Recette et rollback validés"
+    },
+    {
+      "id": "W4",
+      "period": "M4–6",
+      "title": "Socles",
+      "owner": "MSP / équipe IT",
+      "deliverable": "Cluster, landing zone, supervision",
+      "depends": [
+        "W3"
+      ],
+      "gate": "Capacité et restauration vérifiées"
+    },
+    {
+      "id": "W5",
+      "period": "M7–9",
+      "title": "Migration par vagues",
+      "owner": "Équipe IT + métiers",
+      "deliverable": "Workloads éligibles, recettes applicatives",
+      "depends": [
+        "W4"
+      ],
+      "gate": "Go/no-go métier par vague"
+    },
+    {
+      "id": "W6",
+      "period": "M10–12",
+      "title": "Stabilisation",
+      "owner": "RUN / MSP",
+      "deliverable": "As-built, SLA, retrait autorisé",
+      "depends": [
+        "W5"
+      ],
+      "gate": "Passage RUN accepté"
+    }
+  ],
+  "services": [
+    {
+      "id": "S1",
+      "name": "ERP / données critiques",
+      "tier": "T1",
+      "rto_h": 4,
+      "rpo_h": 1,
+      "sla_pct": 99.9,
+      "owner": "Métier ERP"
+    },
+    {
+      "id": "S2",
+      "name": "Identité / DNS",
+      "tier": "T1",
+      "rto_h": 4,
+      "rpo_h": 1,
+      "sla_pct": 99.9,
+      "owner": "Équipe identité"
+    },
+    {
+      "id": "S3",
+      "name": "Portail interne",
+      "tier": "T2",
+      "rto_h": 8,
+      "rpo_h": 4,
+      "sla_pct": 99.5,
+      "owner": "Métier portail"
+    },
+    {
+      "id": "S4",
+      "name": "Utilitaires / batch",
+      "tier": "T3",
+      "rto_h": 24,
+      "rpo_h": 24,
+      "sla_pct": 99.0,
+      "owner": "Équipe RUN"
+    }
+  ],
+  "risks": [
+    {
+      "id": "R01",
+      "title": "Dépendances IBM inconnues",
+      "likelihood": 4,
+      "impact": 5,
+      "owner": "Architecte",
+      "mitigation": "Inventaire plateforme, versions, interfaces, support ; pilote avant migration."
+    },
+    {
+      "id": "R02",
+      "title": "Perte de données à la bascule",
+      "likelihood": 3,
+      "impact": 5,
+      "owner": "RUN",
+      "mitigation": "Sauvegarde vérifiée, gel métier, réconciliation des transactions, rollback."
+    },
+    {
+      "id": "R03",
+      "title": "Verrouillage IAM",
+      "likelihood": 3,
+      "impact": 5,
+      "owner": "RSSI / identité",
+      "mitigation": "Mode observation, groupe pilote, accès d’urgence testés."
+    },
+    {
+      "id": "R04",
+      "title": "Saturation N+1",
+      "likelihood": 3,
+      "impact": 4,
+      "owner": "Architecte",
+      "mitigation": "Mesures p95, réserve 25 %, test de perte d’hôte."
+    },
+    {
+      "id": "R05",
+      "title": "Dépendance MSP",
+      "likelihood": 3,
+      "impact": 4,
+      "owner": "Responsable pôle",
+      "mitigation": "CMDB et documentation détenues par DSI, réversibilité testée."
+    },
+    {
+      "id": "R06",
+      "title": "Dérive coûts cloud",
+      "likelihood": 3,
+      "impact": 3,
+      "owner": "FinOps",
+      "mitigation": "Budgets, tags, suivi consommation, reforecast mensuel."
+    }
+  ],
+  "gates": [
+    {
+      "id": "G01",
+      "title": "Exigences métier et BIA approuvées",
+      "evidence": "Compte rendu métier + RTO/RPO"
+    },
+    {
+      "id": "G02",
+      "title": "Architecture et ADR approuvés",
+      "evidence": "DAT versionné + décision DSI"
+    },
+    {
+      "id": "G03",
+      "title": "Analyse de risques et flux validés",
+      "evidence": "Avis RSSI + matrice de flux"
+    },
+    {
+      "id": "G04",
+      "title": "Capacité mesurée et résilience vérifiée",
+      "evidence": "Mesures p95 + test N+1"
+    },
+    {
+      "id": "G05",
+      "title": "Sauvegarde / restauration / rollback éprouvés",
+      "evidence": "PV de restauration + recette"
+    },
+    {
+      "id": "G06",
+      "title": "Identité et accès de secours validés",
+      "evidence": "Tests MFA/SSO et secours"
+    },
+    {
+      "id": "G07",
+      "title": "Recette technique et métier signée",
+      "evidence": "PV UAT + go/no-go"
+    },
+    {
+      "id": "G08",
+      "title": "RUN, supervision et MSP prêts",
+      "evidence": "As-built + RACI + SLA + transfert"
+    }
+  ]
+}
