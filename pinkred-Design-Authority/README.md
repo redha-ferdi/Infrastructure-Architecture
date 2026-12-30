@@ -1,15 +1,15 @@
 # pinkred Design Authority
 
-## Tableau de bord interactif
-
-[Accéder à pinkred Design Authority](index.html)
-
 **pinkred Design Authority — Redha Ferdi**  
 *IT Architecture · Infrastructure & Operations · Strategic Transformation · Cybersecurity*
 
 Cas pédagogique fictif, sans données client ni déploiement réel. Les hypothèses et objectifs sont à confirmer par mesure, recette et arbitrage.
 
 Dossier d'architecture de référence : de la vision SI à la passation BUILD → RUN. Étude de cas **Entreprise Démo M3** (3 sites, 240 utilisateurs, 60 workloads virtuels, plateforme historique IBM non qualifiée). Ce module complète le dépôt Infrastructure-Architecture sans remplacer les travaux existants.
+
+## Tableau de bord interactif
+
+[Accéder à pinkred Design Authority](index.html)
 
 ![Architecture cible](assets/to-be.png)
 
