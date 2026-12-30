@@ -10,19 +10,27 @@ Architecture des systèmes d'information critiques • BUILD & RUN • Résilien
 
 Portfolio technique destiné à illustrer ma pratique de l'architecture et du pilotage des infrastructures, avec plus de 20 ans d'expérience IT dans des environnements critiques et réglementés, dont cinq ans comme CTO à l'international.
 
+## pinkred Design Authority
+
+Architecture stratégique · Gouvernance SI · Transformation IT
+
+- Schéma directeur SI et roadmap technique
+- DAT, HLD, LLD et ADR
+- Architecture hybride, IAM et modernisation Legacy
+- Gouvernance MSP, BUILD & RUN et Security by Design
+
+**[Explorer le projet Design Authority](pinkred-Design-Authority/)**
+
 ## À découvrir
 
 | Dossier | Contenu |
 |---|---|
+| [Design Authority](pinkred-Design-Authority/) | Gouvernance d'architecture, DAT, HLD, LLD, ADR et transformation du SI |
 | [Architectures](architectures/) | Virtualisation VMware, segmentation réseau, hébergement multisite, architecture applicative santé |
 | [Opérations](operations/) | PRA/PCA, migration, supervision, sauvegarde et exploitation |
 | [Gouvernance](governance/) | Matrice de flux générique, décisions d'architecture et risques |
 | [Dimensionnement](tools/) | Calcul de capacité N+1, stockage et marge de croissance |
 | [Exemples](examples/) | Jeu de données fictif et résultat reproductible |
-## pinkred Design Authority
-
-[Design Authority — Architecture & Strategic Transformation](pinkred-Design-Authority/)
-
 
 ## pinkred Design Authority
 
