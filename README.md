@@ -23,6 +23,27 @@ Portfolio technique destiné à illustrer ma pratique de l'architecture et du pi
 
 [Design Authority — Architecture & Strategic Transformation](pinkred-Design-Authority/)
 
+
+## pinkred Design Authority
+
+**IT Architecture • Strategic Transformation • Infrastructure & Operations**
+
+Conception d'architectures techniques, gouvernance du SI, 
+modernisation des infrastructures et maîtrise du BUILD & RUN.
+
+| Livrable | Description |
+|---|---|
+| [Design Authority](pinkred-Design-Authority/) | Explorer les 18 domaines |
+| [Dashboard](pinkred-Design-Authority/18-Architecture-Dashboard/index.html) | Simulation interactive |
+| [DAT](pinkred-Design-Authority/06-DAT/) | Dossier d'architecture technique |
+| [HLD](pinkred-Design-Authority/07-HLD/) | Architecture globale |
+| [LLD](pinkred-Design-Authority/08-LLD/) | Architecture détaillée |
+| [ADR](pinkred-Design-Authority/09-Architecture-Decision-Records/) | Arbitrages techniques |
+| [Roadmap](pinkred-Design-Authority/05-Technical-Roadmap/) | Transformation du SI |
+
+![Architecture hybride](pinkred-Design-Authority/assets/to-be.png)
+
+**Redha Ferdi | pinkred**
 ## Vue d'ensemble
 
 ```mermaid
