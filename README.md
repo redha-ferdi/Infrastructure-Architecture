@@ -19,6 +19,9 @@ Portfolio technique destiné à illustrer ma pratique de l'architecture et du pi
 | [Gouvernance](governance/) | Matrice de flux générique, décisions d'architecture et risques |
 | [Dimensionnement](tools/) | Calcul de capacité N+1, stockage et marge de croissance |
 | [Exemples](examples/) | Jeu de données fictif et résultat reproductible |
+## pinkred Design Authority
+
+[Design Authority — Architecture & Strategic Transformation](pinkred-Design-Authority/)
 
 ## Vue d'ensemble
 
