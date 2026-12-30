@@ -10,15 +10,6 @@ Architecture des systèmes d'information critiques • BUILD & RUN • Résilien
 
 Portfolio technique destiné à illustrer ma pratique de l'architecture et du pilotage des infrastructures, avec plus de 20 ans d'expérience IT dans des environnements critiques et réglementés, dont cinq ans comme CTO à l'international.
 
-## pinkred Design Authority
-
-Architecture stratégique · Gouvernance SI · Transformation IT
-
-- Schéma directeur SI et roadmap technique
-- DAT, HLD, LLD et ADR
-- Architecture hybride, IAM et modernisation Legacy
-- Gouvernance MSP, BUILD & RUN et Security by Design
-
 **[Explorer le projet Design Authority](pinkred-Design-Authority/)**
 
 ## À découvrir
@@ -49,9 +40,14 @@ modernisation des infrastructures et maîtrise du BUILD & RUN.
 | [ADR](pinkred-Design-Authority/09-Architecture-Decision-Records/) | Arbitrages techniques |
 | [Roadmap](pinkred-Design-Authority/05-Technical-Roadmap/) | Transformation du SI |
 
+### Architecture hybride cible
+
+*Étude de cas fictive — architecture de référence,
+sans données client ni déploiement réel.*
 ![Architecture hybride](pinkred-Design-Authority/assets/to-be.png)
 
 **Redha Ferdi | pinkred**
+
 ## Vue d'ensemble
 
 ```mermaid
