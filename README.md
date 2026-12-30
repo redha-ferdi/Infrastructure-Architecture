@@ -1,10 +1,8 @@
 # Infrastructure Architecture | Redha Ferdi
 
-<!-- pinkred:identity:start -->
 **pinkred Infrastructure Architecture Lab — Redha Ferdi**
 
 *Architecture IT · BUILD & RUN, haute disponibilité et résilience*
-<!-- pinkred:identity:end -->
 
 Architecture des systèmes d'information critiques • BUILD & RUN • Résilience • Sécurité opérationnelle
 
@@ -46,8 +44,6 @@ modernisation des infrastructures et maîtrise du BUILD & RUN.
 sans données client ni déploiement réel.*
 ![Architecture hybride](pinkred-Design-Authority/assets/to-be.png)
 
-**Redha Ferdi | pinkred**
-
 ## Vue d'ensemble
 
 ```mermaid
@@ -84,18 +80,12 @@ python -m unittest discover -s tests -v
 
 Le calcul est une aide au cadrage, pas un outil de validation constructeur. Voir [hypothèses et limites](tools/README.md).
 
-## Author
-
-Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity
+## Auteur
 
 Les documents sont rédigés en français ; les scripts utilisent des noms de variables anglais.
 
-<!-- pinkred:signature:start -->
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue.
 
 **Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->

@@ -49,10 +49,9 @@ python -m unittest discover -s tests -v
 node tests/test_model.cjs
 node tests/test_dashboard.cjs
 ```
-## Installation incrémentale
-Copier le dossier entier pinkred-Design-Authority à la racine du dépôt Infrastructure-Architecture. Ne supprimer aucun fichier existant, surtout .git. Ajouter manuellement dans le README racine un lien vers ce module si souhaité. Les codes et les documents de ce dossier sont indépendants du reste du dépôt.
+## Démarrage rapide
 
-Voir [le bilan de validation](VALIDATION.md).
+Cloner ou télécharger le dépôt, puis ouvrir [index.html](index.html) dans un navigateur. Le tableau de bord fonctionne localement, sans serveur ni service externe.
 
 ## Périmètre et confidentialité
 Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et les calculs et règles de démonstration sont validés par tests locaux. Aucun environnement IBM, VMware, Azure ou Entra ID réel n'a été déployé ni testé ; la validation porte sur les calculs, les données et le fonctionnement du démonstrateur. Les spécifications sont des modèles à compléter avec les données, les décisions et les recettes d'un projet réel.

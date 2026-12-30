@@ -67,6 +67,5 @@ pinkred-Design-Authority/
   tests/test_model.py
   tools/
   tools/model.py
-  VALIDATION.md
   TREE.md
 ```

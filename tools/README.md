@@ -1,10 +1,8 @@
 # Capacity planner
 
-<!-- pinkred:identity:start -->
 **pinkred Infrastructure Architecture Lab — Redha Ferdi**
 
 *Architecture IT · BUILD & RUN, haute disponibilité et résilience — Outillage technique et validation d’architecture*
-<!-- pinkred:identity:end -->
 
 Le script calcule la capacité restant après la perte d'un hôte pour un cluster homogène, et compare la demande projetée (croissance incluse) à un seuil d'utilisation CPU/RAM configurable. Le stockage est estimé sur la capacité utile déclarée (après RAID/réplication) et une réserve configurable.
 
@@ -17,10 +15,4 @@ Le script calcule la capacité restant après la perte d'un hôte pour un cluste
 
 Lancer depuis la racine : `python tools/capacity.py examples/cluster.json`.
 
-<!-- pinkred:signature:start -->
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
-
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->
